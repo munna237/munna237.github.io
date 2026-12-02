@@ -1,6 +1,6 @@
 # Mohammad Mehedi Hasan Munna: research portfolio
 
-A static portfolio site with **about**, **publications**, **gallery**, **people** and **cv** pages. Its look is adapted from the [al-folio](https://github.com/alshedivat/al-folio) Jekyll theme (MIT), with a light/dark toggle. It is plain HTML and CSS with a few lines of JavaScript for the filters and the photo viewer. There is no framework.
+A static portfolio site with **about**, **publications**, **gallery**, **people** and **cv** pages. Its layout follows the [Academic Pages](https://academicpages.github.io/) / [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) style: a grey header bar, a sticky profile sidebar and outlined venue badges. It is plain HTML and CSS with a few lines of JavaScript for the filters and the photo viewer. There is no framework.
 
 ```
 index.html          Home: bio, news, current work, selected publications
@@ -48,5 +48,5 @@ Tags become the filter buttons automatically.
 - **News:** add `("Mon YYYY", "What happened.")` to the top of `NEWS`.
 - **Current work:** `CURRENT_WORK` entries are `(title, one line, status)`.
 - **People:** add a profile to `PEOPLE`. Only entries with `"confirmed": True` are published, and the **people** page and menu item appear once at least one is confirmed. Put photos in `assets/people/`. To preview unconfirmed entries locally, run `python3 _source/build.py --preview-unconfirmed`, but don't commit that output.
-- **Venue badges:** the short label beside each paper comes from `VENUE_ABBR`, keyed by DOI.
+- **Venue badges:** the label beside each paper (e.g. `IEEE Access, 2026`) comes from `VENUE_ABBR`, keyed by DOI, plus the year.
 - **Publications:** add a tuple to `PUBS`. The filter counts update by themselves.
