@@ -261,6 +261,14 @@ VENUE_ABBR = {
     "10.1007/978-3-032-11352-8_4": "CCIS",
 }
 
+# Article type shown under a paper when it differs from the default for its kind
+# ("Journal article", "Conference paper", "Book chapter"), keyed by DOI.
+PUB_TYPE = {
+    "10.1186/s13104-026-08157-y": "Data Note",
+    "10.1186/s13104-026-08164-z": "Data Note",
+    "10.1186/s13104-026-08158-x": "Data Note",
+}
+
 # People page: mentors and collaborators. Profiles alternate image right/left.
 #   name, lines (shown under the photo), bio, photo (file in assets/people/, or None
 #   for an initials badge), url (or None), confirmed.

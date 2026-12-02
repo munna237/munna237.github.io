@@ -126,7 +126,7 @@ def pub_item(p, match=False):
         <li class="pub"{m}>
           <p class="pub__head"><span class="venue" title="{e(venue)}">{e(badge_text)}</span> <a class="pub__title" href="https://doi.org/{e(doi)}">{e(title)}</a></p>
           <p class="pub__authors">{authors_html(authors)}</p>
-          <p class="pub__venue"><em>{e(venue)}</em>. {TYPE_LABEL[kind]}.</p>
+          <p class="pub__venue"><em>{e(venue)}</em>. {e(globals().get("PUB_TYPE", {}).get(doi, TYPE_LABEL[kind]))}.</p>
         </li>"""
 
 
@@ -198,6 +198,8 @@ def home():
 
 def publications():
     counts = {k: sum(1 for p in PUBS if p[0] == k) for k in TYPE_LABEL}
+    n_notes = sum(1 for p in PUBS if globals().get("PUB_TYPE", {}).get(p[5]) == "Data Note")
+    notes_text = f" (including {n_notes} data notes)" if n_notes else ""
     bar = filter_bar("pub-list", [("all", "All", len(PUBS)), ("journal", "Journals", counts["journal"]),
                                   ("conference", "Conferences", counts["conference"]),
                                   ("chapter", "Book chapter", counts["chapter"])], "Filter publications by type")
@@ -213,7 +215,7 @@ def publications():
         </li>""" for n, d, a, u, _ in DATASETS)
     main = f"""
       <h1 class="doc-title">Publications</h1>
-      <p class="lead">{len(PUBS)} peer-reviewed publications: {counts['journal']} journal articles, {counts['conference']} conference papers and {counts['chapter']} book chapter. Titles link to the DOI.</p>
+      <p class="lead">{len(PUBS)} peer-reviewed publications: {counts['journal']} journal articles{notes_text}, {counts['conference']} conference papers and {counts['chapter']} book chapter. Titles link to the DOI.</p>
       {bar}
       <div id="pub-list">
 {''.join(groups)}
