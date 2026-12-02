@@ -217,6 +217,11 @@ GALLERY = [
     {"file": "ieee-workshop.jpg",
      "caption": "Workshop with the IEEE CS BDC Student Activities Committee, as Public Relations Executive",
      "date": "2025", "tags": ["Workshop", "IEEE CS BDC"]},
+    {"file": "iccit-2024.jpg",
+     "caption": "Presenting “Automated Diagnosis of Acute Lymphoblastic Leukemia Leveraging EfficientNet and Fastai” at the 27th International Conference on Computer and Information Technology (ICCIT 2024)",
+     "alt": "Mohammad Mehedi Hasan Munna holding a conference certificate with two ICCIT 2024 officials",
+     "place": "Cox’s Bazar, Bangladesh", "date": "2024",
+     "tags": ["Paper presentation", "ICCIT 2024"]},
 ]
 
 # Short venue labels shown as badges next to each publication (al-folio style), keyed by DOI.
