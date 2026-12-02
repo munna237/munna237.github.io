@@ -19,7 +19,7 @@ PERSON = {
 
 ABOUT = (
     "I am a Computer Science and Engineering researcher and current Research Assistant at North South "
-    "University who enjoys both teaching and discovery. I have 15 peer-reviewed publications in medical "
+    "University who enjoys both teaching and discovery. I have 18 peer-reviewed publications in medical "
     "imaging, computer vision, and embedded AI, with additional manuscripts in progress alongside "
     "collaborators in the United States, Canada, and at Intel. I aim to help students learn to question, "
     "build, and explore, while continuing research that makes AI useful and trustworthy in real-world "
@@ -33,6 +33,15 @@ INTERESTS = [
 
 # type: journal | conference | chapter
 PUBS = [
+    ("journal", 2026, "Munna, M. M. H., Islam, T., Bari, S., Antu, N. H., Kabir, A. H., Tulona, R. F., Islam, A., & Amin, M. A.",
+     "TeaLeafDiseaseBD: a high-resolution annotated smartphone image dataset of healthy and diseased tea leaves from Bangladesh",
+     "BMC Research Notes", "10.1186/s13104-026-08164-z", "In press"),
+    ("journal", 2026, "Munna, M. M. H., Islam, T., Saha, S., Safy, I. H., Bari, S., Rahman, M. M., Akter, R., Akter, J., Antu, N. H., Kabir, A. H., Tulona, R. F., Islam, A., & Amin, M. A.",
+     "RiceLeafDiseaseBD: a field-based annotated smartphone image dataset of healthy and diseased rice leaves from Bangladesh",
+     "BMC Research Notes", "10.1186/s13104-026-08157-y", "In press"),
+    ("journal", 2026, "Munna, M. M. H., Islam, T., Kalam, M. K., Roja, T. K., Ahammed, K. O., Towhid, M. T. B., Safy, I. H., Nusrat, S., Bari, S., Kabir, S. S., Sultana, T., Antu, N. H., Tulona, R. F., & Kabir, A. H.",
+     "FloraBD: a field-collected multi-category smartphone image dataset of ornamental, medicinal, and wild flowering plants from Bangladesh for computer vision and biodiversity research",
+     "BMC Research Notes", "10.1186/s13104-026-08158-x", "In press"),
     ("journal", 2026, "Munna, M. M. H., Rafi, A. M. C., Sami, M. J. I., Sifat, K. M., Sultana, T., Islam, R. U., Tulona, R. F., & Kabir, A. H.",
      "Self-Supervised Learning for Accelerated MRI: A Critical Review of Paradigms, Trustworthiness, and Translational Challenges",
      "Journal of Magnetic Resonance Imaging", "10.1002/jmri.70618", "In press"),
@@ -165,6 +174,7 @@ LEDE = "I build AI for medical imaging, crop disease and embedded devices."
 # News: newest first. (date label, text). Only month-dated facts from the CV
 # for now; replace or extend with real updates.
 NEWS = [
+    ("Nov 2026", "Three data papers accepted in BMC Research Notes: RiceLeafDiseaseBD, TeaLeafDiseaseBD and FloraBD."),
     ("May 2026", "Started as a Research Assistant at North South University, working on IoT monitoring systems and biomedical image analysis."),
     ("Mar 2026", "Became Secretary of the IEEE CS BDC Student Activities Committee and of the IEEE Computer Society Bangladesh Chapter Secretariat."),
     ("Dec 2025", "Joined the Center for Computational & Data Sciences at IUB as a Research Intern, building rice and tea leaf disease datasets."),
@@ -231,6 +241,9 @@ GALLERY = [
 
 # Short venue labels shown as badges next to each publication (al-folio style), keyed by DOI.
 VENUE_ABBR = {
+    "10.1186/s13104-026-08157-y": "BMC Res. Notes",
+    "10.1186/s13104-026-08164-z": "BMC Res. Notes",
+    "10.1186/s13104-026-08158-x": "BMC Res. Notes",
     "10.1002/jmri.70618": "JMRI",
     "10.1016/j.atech.2026.102550": "Smart Agri. Tech.",
     "10.1371/journal.pone.0358557": "PLOS ONE",
