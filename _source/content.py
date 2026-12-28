@@ -19,7 +19,7 @@ PERSON = {
 
 ABOUT = (
     "I am a Computer Science and Engineering researcher and current Research Assistant at North South "
-    "University who enjoys both teaching and discovery. I have 18 peer-reviewed publications in medical "
+    "University who enjoys both teaching and discovery. I have 20 peer-reviewed publications in medical "
     "imaging, computer vision, and embedded AI, with additional manuscripts in progress alongside "
     "collaborators in the United States, Canada, and at Intel. I aim to help students learn to question, "
     "build, and explore, while continuing research that makes AI useful and trustworthy in real-world "
@@ -33,6 +33,12 @@ INTERESTS = [
 
 # type: journal | conference | chapter
 PUBS = [
+    ("journal", 2026, "Munna, M. M. H., Kabir, A. H., Tulona, R. F., Jawad, M. A., Antu, N. H., Mulk, M. M. U., & Chowdhury, A.",
+     "Evaluating Centered Kernel Alignment for Frozen-Encoder Selection in Logit-Level Fusion: A Pre-Specified Multi-Domain Study",
+     "IEEE Access", "10.1109/ACCESS.2026.3768475", "Early access"),
+    ("journal", 2026, "Munna, M. M. H., Kabir, A. H., Tulona, R. F., Zahid, T. B., Antu, N. H., Mulk, M. M. U., & Chowdhury, A.",
+     "Does Local Data Beat ImageNet at Laboratory Scale? A Budget-Matched Study of Self-Supervised Pretraining and Near-Duplicate Inflation in Agricultural Vision",
+     "IEEE Access", "10.1109/ACCESS.2026.3766783", "Early access"),
     ("journal", 2026, "Munna, M. M. H., Islam, T., Bari, S., Antu, N. H., Kabir, A. H., Tulona, R. F., Islam, A., & Amin, M. A.",
      "TeaLeafDiseaseBD: a high-resolution annotated smartphone image dataset of healthy and diseased tea leaves from Bangladesh",
      "BMC Research Notes", "10.1186/s13104-026-08164-z", "In press"),
@@ -174,6 +180,7 @@ LEDE = "I build AI for medical imaging, crop disease and embedded devices."
 # News: newest first. (date label, text). Only month-dated facts from the CV
 # for now; replace or extend with real updates.
 NEWS = [
+    ("Dec 2026", "Two papers accepted in IEEE Access: one on centered kernel alignment for frozen-encoder selection in logit-level fusion, and one on self-supervised pretraining and near-duplicate inflation in agricultural vision."),
     ("Nov 2026", "Three data papers accepted in BMC Research Notes: RiceLeafDiseaseBD, TeaLeafDiseaseBD and FloraBD."),
     ("May 2026", "Started as a Research Assistant at North South University, working on IoT monitoring systems and biomedical image analysis."),
     ("Mar 2026", "Became Secretary of the IEEE CS BDC Student Activities Committee and of the IEEE Computer Society Bangladesh Chapter Secretariat."),
@@ -257,6 +264,8 @@ GALLERY = [
 
 # Short venue labels shown as badges next to each publication (al-folio style), keyed by DOI.
 VENUE_ABBR = {
+    "10.1109/ACCESS.2026.3768475": "IEEE Access",
+    "10.1109/ACCESS.2026.3766783": "IEEE Access",
     "10.1186/s13104-026-08157-y": "BMC Res. Notes",
     "10.1186/s13104-026-08164-z": "BMC Res. Notes",
     "10.1186/s13104-026-08158-x": "BMC Res. Notes",
