@@ -53,7 +53,8 @@ p { margin: 0 0 1rem; }
 .sidebar { position: sticky; top: 4.25rem; font-size: .9rem; }
 .sidebar__photo { display: block; width: 180px; height: 180px; object-fit: cover; border: 1px solid var(--border); border-radius: 2px; margin-bottom: 1.1rem; }
 .sidebar__name { margin: 0 0 .15rem; font-size: 1.35rem; line-height: 1.25; font-weight: 700; color: var(--heading); }
-.sidebar__role { margin: 0 0 1.25rem; color: var(--muted); line-height: 1.45; }
+.sidebar__role { margin: 0 0 .5rem; color: var(--muted); line-height: 1.45; }
+.sidebar__role:last-of-type { margin-bottom: 1.25rem; }
 .sidebar__title { color: var(--link); }
 .sidebar__heading {
   margin: 1.25rem 0 .5rem; font-size: .8rem; font-weight: 700; color: var(--heading);

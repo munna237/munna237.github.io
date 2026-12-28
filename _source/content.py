@@ -19,7 +19,8 @@ PERSON = {
 
 ABOUT = (
     "I am a Computer Science and Engineering researcher and current Research Assistant at North South "
-    "University who enjoys both teaching and discovery. I have 20 peer-reviewed publications in medical "
+    "University who enjoys both teaching and discovery. "
+    "I am also pursuing an M.Sc. in Computer Science at Jahangirnagar University. I have 20 peer-reviewed publications in medical "
     "imaging, computer vision, and embedded AI, with additional manuscripts in progress alongside "
     "collaborators in the United States, Canada, and at Intel. I aim to help students learn to question, "
     "build, and explore, while continuing research that makes AI useful and trustworthy in real-world "
@@ -135,6 +136,7 @@ EXPERIENCE = [
 ]
 
 EDUCATION = [
+    ("Jahangirnagar University", "M.Sc. in Computer Science", "2026 – present", "In progress"),
     ("East West University, Dhaka, Bangladesh", "B.Sc. in Computer Science and Engineering", "2022 – 2026", "CGPA 3.14 / 4.00"),
     ("Sabujbagh Government College", "Higher Secondary Certificate (HSC)", "2018 – 2020", "GPA 5.00 / 5.00"),
     ("Motijheel Model School & College", "Secondary School Certificate (SSC)", "2016 – 2018", "GPA 5.00 / 5.00"),
@@ -174,12 +176,19 @@ CERTS = [
 AWARDS = [("Best Intern", "ICT Olympiad Bangladesh, Season 2", "2025")]
 
 
+# Current positions shown under the name in the sidebar: (title, organisation).
+AFFILIATIONS = [
+    ("Research Assistant", "North South University"),
+    ("M.Sc. student", "Jahangirnagar University"),
+]
+
 LEDE = "I build AI for medical imaging, crop disease and embedded devices."
 
 # ---------------------------------------------------------------------------
 # News: newest first. (date label, text). Only month-dated facts from the CV
 # for now; replace or extend with real updates.
 NEWS = [
+    ("Dec 2026", "Started the M.Sc. in Computer Science at Jahangirnagar University."),
     ("Dec 2026", "Two papers accepted in IEEE Access: one on centered kernel alignment for frozen-encoder selection in logit-level fusion, and one on self-supervised pretraining and near-duplicate inflation in agricultural vision."),
     ("Nov 2026", "Three data papers accepted in BMC Research Notes: RiceLeafDiseaseBD, TeaLeafDiseaseBD and FloraBD."),
     ("May 2026", "Started as a Research Assistant at North South University, working on IoT monitoring systems and biomedical image analysis."),

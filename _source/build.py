@@ -64,11 +64,13 @@ def sidebar():
     if PEOPLE_LIVE:
         names = "".join(f'<li><a href="people.html">{e(p["name"])}</a></li>' for p in PEOPLE_LIVE)
         people = f'<h3 class="sidebar__heading sidebar__heading--plain">Mentors &amp; collaborators</h3><ul class="sidebar__list">{names}</ul>'
+    affs = globals().get("AFFILIATIONS") or [("Research Assistant", "North South University")]
+    roles = "".join(f'<p class="sidebar__role"><span class="sidebar__title">{e(t)},</span><br>{e(o)}</p>' for t, o in affs)
     return f"""
     <aside class="sidebar" aria-label="Profile">
       <img class="sidebar__photo" src="assets/munna.jpg" alt="Portrait of {e(PERSON['name'])}" width="180" height="180">
       <h2 class="sidebar__name">{e(PERSON['name'])}</h2>
-      <p class="sidebar__role"><span class="sidebar__title">Research Assistant,</span><br>North South University</p>
+      {roles}
       <h3 class="sidebar__heading">Contact</h3>
       <ul class="sidebar__list">{''.join(contact)}</ul>
       {people}
