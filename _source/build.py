@@ -64,7 +64,7 @@ def sidebar():
     if PEOPLE_LIVE:
         names = "".join(f'<li><a href="people.html">{e(p["name"])}</a></li>' for p in PEOPLE_LIVE)
         people = f'<h3 class="sidebar__heading sidebar__heading--plain">Mentors &amp; collaborators</h3><ul class="sidebar__list">{names}</ul>'
-    affs = globals().get("AFFILIATIONS") or [("Research Assistant", "North South University")]
+    affs = globals().get("AFFILIATIONS") or [(PERSON["role"].split(", ")[0], PERSON["role"].split(", ", 1)[1])]
     roles = "".join(f'<p class="sidebar__role"><span class="sidebar__title">{e(t)},</span><br>{e(o)}</p>' for t, o in affs)
     return f"""
     <aside class="sidebar" aria-label="Profile">
@@ -325,8 +325,8 @@ def cv():
         return "".join(f"""
           <li><span class="cv__date">{e(d)}</span><div><p class="cv__title">{t}</p>{s}</div></li>""" for d, t, s in items)
     edu = rows([(when, e(deg), f'<p class="cv__sub">{e(inst)}. {e(g)}</p>') for inst, deg, when, g in EDUCATION])
-    exp = rows([(when, e(role), f'<p class="cv__sub">{e(org)}, {e(loc)}</p><ul class="cv__points">'
-                 + "".join(f"<li>{e(b)}</li>" for b in bullets) + "</ul>") for role, org, loc, when, bullets in EXPERIENCE])
+    exp = rows([(when, e(role), f'<p class="cv__sub">{e(org)}, {e(loc)}</p>'
+                 + (('<ul class="cv__points">' + "".join(f"<li>{e(b)}</li>" for b in bullets) + "</ul>") if bullets else "")) for role, org, loc, when, bullets in EXPERIENCE])
     certs = rows([(d or "", e(n), f'<p class="cv__sub">{e(by)}</p>' if by else "") for n, by, d in CERTS])
     awards = rows([(y, e(t), f'<p class="cv__sub">{e(o)}</p>') for t, o, y in AWARDS])
     lead = rows([(when, e(t), f'<p class="cv__sub">{e(d)}</p>') for t, when, d in LEADERSHIP])

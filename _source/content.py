@@ -5,7 +5,7 @@ Transcribed from Munna_CV.pdf (22 Nov 2026).
 
 PERSON = {
     "name": "Mohammad Mehedi Hasan Munna",
-    "role": "Research Assistant, North South University",
+    "role": "Guest Researcher, North South University",
     "place": "Dhaka, Bangladesh",
     "email": "mohammadmehedi.munna@gmail.com",
     "links": [
@@ -18,7 +18,7 @@ PERSON = {
 }
 
 ABOUT = (
-    "I am a Computer Science and Engineering researcher and current Research Assistant at North South "
+    "I am a Computer Science and Engineering researcher and current Guest Researcher at North South "
     "University who enjoys both teaching and discovery. "
     "I am also pursuing an M.Sc. in Computer Science at Jahangirnagar University. I have 20 peer-reviewed publications in medical "
     "imaging, computer vision, and embedded AI, with additional manuscripts in progress alongside "
@@ -119,7 +119,8 @@ DATASETS = [
 ]
 
 EXPERIENCE = [
-    ("Research Assistant", "North South University", "Dhaka, Bangladesh", "May 2026 – present", [
+    ("Guest Researcher", "North South University", "Dhaka, Bangladesh", "Dec 2026 – present", []),
+    ("Research Assistant", "North South University", "Dhaka, Bangladesh", "May 2026 – Dec 2026", [
         "Designed and developed IoT-based environmental monitoring solutions, including real-time flood detection and smart agriculture systems.",
         "Conducted applied research in biomedical image analysis, focusing on automated diagnostic workflows and clinical imaging tasks.",
         "Investigated and adapted foundation models alongside custom deep learning algorithms for multi-domain computer vision and sensor-driven applications.",
@@ -178,7 +179,7 @@ AWARDS = [("Best Intern", "ICT Olympiad Bangladesh, Season 2", "2025")]
 
 # Current positions shown under the name in the sidebar: (title, organisation).
 AFFILIATIONS = [
-    ("Research Assistant", "North South University"),
+    ("Guest Researcher", "North South University"),
     ("M.Sc. student", "Jahangirnagar University"),
 ]
 
@@ -188,6 +189,7 @@ LEDE = "I build AI for medical imaging, crop disease and embedded devices."
 # News: newest first. (date label, text). Only month-dated facts from the CV
 # for now; replace or extend with real updates.
 NEWS = [
+    ("Dec 2026", "Became a Guest Researcher at North South University."),
     ("Dec 2026", "Started the M.Sc. in Computer Science at Jahangirnagar University."),
     ("Dec 2026", "Two papers accepted in IEEE Access: one on centered kernel alignment for frozen-encoder selection in logit-level fusion, and one on self-supervised pretraining and near-duplicate inflation in agricultural vision."),
     ("Nov 2026", "Three data papers accepted in BMC Research Notes: RiceLeafDiseaseBD, TeaLeafDiseaseBD and FloraBD."),
@@ -199,7 +201,7 @@ NEWS = [
 ]
 
 # What I'm working on now: (title, one-line description, status).
-# Drawn from the current Research Assistant role in the CV.
+# Work at North South University (Research Assistant May–Dec 2026, Guest Researcher from Dec 2026).
 CURRENT_WORK = [
     ("IoT environmental monitoring", "Real-time flood detection and smart agriculture systems built on embedded sensors.", "Ongoing at NSU"),
     ("Biomedical image analysis", "Automated diagnostic workflows for clinical imaging tasks.", "Ongoing at NSU"),
